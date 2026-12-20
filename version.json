@@ -1,6 +1,6 @@
 {
-  "version": "1.0.5",
-  "notes": "تحديث تجريبي 3",
+  "version": "1.0.6",
+  "notes": "تحديث تجريبي 3: إصلاح ظهور إنذار التحديث بعد التطبيق",
   "html": "https://zakeroffical50-cloud.github.io/Zaker/12345.html",
   "link": "https://zakeroffical50-cloud.github.io/Zaker/zaker-v1.0.2-1.apk",
   "force": false
